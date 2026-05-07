@@ -72,3 +72,14 @@ uvicorn api.app:app --reload
 
 ### Open Swagger UI
 http://127.0.0.1:8000/docs
+
+## Project Screenshots
+
+### Swagger API Documentation
+![Swagger UI](assets/swagger_ui.png)
+
+### XGBoost Forecasting
+![XGBoost Forecast](assets/xgboost_forecast.png)
+
+### LSTM Forecasting
+![LSTM Forecast](assets/lstm_forecast.png)
